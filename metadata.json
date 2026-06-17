@@ -1,0 +1,6 @@
+{
+  "name": "Class Attendance Pro",
+  "description": "A sophisticated student attendance management dashboard with quick-entry parsing, real-time analytics, and AI-powered reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
